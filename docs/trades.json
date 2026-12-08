@@ -1,44 +1,6 @@
 {
   "active": [
     {
-      "id": "ETHUSDT-2026-12-06T13:11:12.147673+00:00",
-      "symbol": "ETHUSDT",
-      "entry_price": 1432.33,
-      "sl": 1389.3601,
-      "tp1": 1475.2999,
-      "tp2": 1518.2698,
-      "tp3": 1575.563,
-      "score": 54,
-      "entry_time": "2026-12-06T13:11:12.147673+00:00",
-      "status": "active",
-      "engines": {
-        "volume": 0,
-        "orderbook": 20,
-        "whale": 12,
-        "momentum": 12,
-        "breakout": 10
-      }
-    },
-    {
-      "id": "ETHUSDT-2026-12-08T12:20:45.931525+00:00",
-      "symbol": "ETHUSDT",
-      "entry_price": 1459.92,
-      "sl": 1416.1224,
-      "tp1": 1503.7176,
-      "tp2": 1547.5152,
-      "tp3": 1605.912,
-      "score": 50,
-      "entry_time": "2026-12-08T12:20:45.931525+00:00",
-      "status": "active",
-      "engines": {
-        "volume": 0,
-        "orderbook": 20,
-        "whale": 0,
-        "momentum": 20,
-        "breakout": 10
-      }
-    },
-    {
       "id": "APTUSDT-2026-12-08T12:20:46.116137+00:00",
       "symbol": "APTUSDT",
       "entry_price": 0.3664,
@@ -27754,11 +27716,59 @@
       "exit_time": "2026-12-08T04:30:44.873890+00:00",
       "pnl_pct": 3.12,
       "duration_minutes": 2909
+    },
+    {
+      "id": "ETHUSDT-2026-12-06T13:11:12.147673+00:00",
+      "symbol": "ETHUSDT",
+      "entry_price": 1432.33,
+      "sl": 1389.3601,
+      "tp1": 1475.2999,
+      "tp2": 1518.2698,
+      "tp3": 1575.563,
+      "score": 54,
+      "entry_time": "2026-12-06T13:11:12.147673+00:00",
+      "status": "closed",
+      "engines": {
+        "volume": 0,
+        "orderbook": 20,
+        "whale": 12,
+        "momentum": 12,
+        "breakout": 10
+      },
+      "exit_type": "timeout",
+      "exit_price": 1417.69,
+      "exit_time": "2026-12-08T15:49:26.422452+00:00",
+      "pnl_pct": -1.02,
+      "duration_minutes": 3038
+    },
+    {
+      "id": "ETHUSDT-2026-12-08T12:20:45.931525+00:00",
+      "symbol": "ETHUSDT",
+      "entry_price": 1459.92,
+      "sl": 1416.1224,
+      "tp1": 1503.7176,
+      "tp2": 1547.5152,
+      "tp3": 1605.912,
+      "score": 50,
+      "entry_time": "2026-12-08T12:20:45.931525+00:00",
+      "status": "closed",
+      "engines": {
+        "volume": 0,
+        "orderbook": 20,
+        "whale": 0,
+        "momentum": 20,
+        "breakout": 10
+      },
+      "exit_type": "sl_hit",
+      "exit_price": 1416.1224,
+      "exit_time": "2026-12-08T14:45:00+00:00",
+      "pnl_pct": -3.0,
+      "duration_minutes": 144
     }
   ],
   "meta": {
-    "total_active": 3,
-    "total_closed": 1154,
-    "last_updated": "2026-12-08T12:20:46.117617+00:00"
+    "total_active": 1,
+    "total_closed": 1156,
+    "last_updated": "2026-12-08T15:49:31.518472+00:00"
   }
 }
