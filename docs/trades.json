@@ -18,63 +18,6 @@
         "momentum": 12,
         "breakout": 10
       }
-    },
-    {
-      "id": "INJUSDT-2026-12-13T07:31:34.829060+00:00",
-      "symbol": "INJUSDT",
-      "entry_price": 4.917,
-      "sl": 4.76949,
-      "tp1": 5.06451,
-      "tp2": 5.21202,
-      "tp3": 5.4087,
-      "score": 50,
-      "entry_time": "2026-12-13T07:31:34.829060+00:00",
-      "status": "active",
-      "engines": {
-        "volume": 8,
-        "orderbook": 12,
-        "whale": 0,
-        "momentum": 20,
-        "breakout": 10
-      }
-    },
-    {
-      "id": "ATOMUSDT-2026-12-14T06:16:44.288401+00:00",
-      "symbol": "ATOMUSDT",
-      "entry_price": 0.989,
-      "sl": 0.95933,
-      "tp1": 1.01867,
-      "tp2": 1.04834,
-      "tp3": 1.0879,
-      "score": 62,
-      "entry_time": "2026-12-14T06:16:44.288401+00:00",
-      "status": "active",
-      "engines": {
-        "volume": 20,
-        "orderbook": 12,
-        "whale": 0,
-        "momentum": 20,
-        "breakout": 10
-      }
-    },
-    {
-      "id": "ORDIUSDT-2026-12-14T06:16:44.515191+00:00",
-      "symbol": "ORDIUSDT",
-      "entry_price": 2.143,
-      "sl": 2.07871,
-      "tp1": 2.20729,
-      "tp2": 2.27158,
-      "tp3": 2.3573,
-      "score": 54,
-      "entry_time": "2026-12-14T06:16:44.515191+00:00",
-      "status": "active",
-      "engines": {
-        "volume": 0,
-        "orderbook": 12,
-        "whale": 20,
-        "momentum": 12,
-        "breakout": 10
-      }
     }
   ],
   "closed": [
@@ -27917,11 +27860,83 @@
       "exit_time": "2026-12-14T06:16:40.848427+00:00",
       "pnl_pct": 0.55,
       "duration_minutes": 3063
+    },
+    {
+      "id": "INJUSDT-2026-12-13T07:31:34.829060+00:00",
+      "symbol": "INJUSDT",
+      "entry_price": 4.917,
+      "sl": 4.76949,
+      "tp1": 5.06451,
+      "tp2": 5.21202,
+      "tp3": 5.4087,
+      "score": 50,
+      "entry_time": "2026-12-13T07:31:34.829060+00:00",
+      "status": "closed",
+      "engines": {
+        "volume": 8,
+        "orderbook": 12,
+        "whale": 0,
+        "momentum": 20,
+        "breakout": 10
+      },
+      "exit_type": "sl_hit",
+      "exit_price": 4.76949,
+      "exit_time": "2026-12-14T15:30:00+00:00",
+      "pnl_pct": -3.0,
+      "duration_minutes": 1918
+    },
+    {
+      "id": "ATOMUSDT-2026-12-14T06:16:44.288401+00:00",
+      "symbol": "ATOMUSDT",
+      "entry_price": 0.989,
+      "sl": 0.95933,
+      "tp1": 1.01867,
+      "tp2": 1.04834,
+      "tp3": 1.0879,
+      "score": 62,
+      "entry_time": "2026-12-14T06:16:44.288401+00:00",
+      "status": "closed",
+      "engines": {
+        "volume": 20,
+        "orderbook": 12,
+        "whale": 0,
+        "momentum": 20,
+        "breakout": 10
+      },
+      "exit_type": "sl_hit",
+      "exit_price": 0.95933,
+      "exit_time": "2026-12-14T20:45:00+00:00",
+      "pnl_pct": -3.0,
+      "duration_minutes": 868
+    },
+    {
+      "id": "ORDIUSDT-2026-12-14T06:16:44.515191+00:00",
+      "symbol": "ORDIUSDT",
+      "entry_price": 2.143,
+      "sl": 2.07871,
+      "tp1": 2.20729,
+      "tp2": 2.27158,
+      "tp3": 2.3573,
+      "score": 54,
+      "entry_time": "2026-12-14T06:16:44.515191+00:00",
+      "status": "closed",
+      "engines": {
+        "volume": 0,
+        "orderbook": 12,
+        "whale": 20,
+        "momentum": 12,
+        "breakout": 10
+      },
+      "exit_type": "sl_hit",
+      "exit_price": 2.07871,
+      "exit_time": "2026-12-14T11:30:00+00:00",
+      "pnl_pct": -3.0,
+      "duration_minutes": 313
     }
   ],
   "meta": {
-    "total_active": 4,
-    "total_closed": 1160,
-    "last_updated": "2026-12-14T10:37:12.194975+00:00"
+    "total_active": 1,
+    "total_closed": 1163,
+    "last_updated": "2026-12-15T01:57:49.481382+00:00"
   }
 }
