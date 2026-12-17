@@ -1,5 +1,25 @@
 {
-  "active": [],
+  "active": [
+    {
+      "id": "AVAXUSDT-2026-12-17T01:00:18.715736+00:00",
+      "symbol": "AVAXUSDT",
+      "entry_price": 5.745,
+      "sl": 5.57265,
+      "tp1": 5.91735,
+      "tp2": 6.0897,
+      "tp3": 6.3195,
+      "score": 50,
+      "entry_time": "2026-12-17T01:00:18.715736+00:00",
+      "status": "active",
+      "engines": {
+        "volume": 0,
+        "orderbook": 0,
+        "whale": 20,
+        "momentum": 20,
+        "breakout": 10
+      }
+    }
+  ],
   "closed": [
     {
       "id": "INJUSDT-2026-05-25T12:47:12.460126+00:00",
@@ -27939,8 +27959,8 @@
     }
   ],
   "meta": {
-    "total_active": 0,
+    "total_active": 1,
     "total_closed": 1164,
-    "last_updated": "2026-12-16T22:18:01.292133+00:00"
+    "last_updated": "2026-12-17T01:00:18.717603+00:00"
   }
 }
