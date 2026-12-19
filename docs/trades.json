@@ -1,25 +1,6 @@
 {
   "active": [
     {
-      "id": "AVAXUSDT-2026-12-17T01:00:18.715736+00:00",
-      "symbol": "AVAXUSDT",
-      "entry_price": 5.745,
-      "sl": 5.57265,
-      "tp1": 5.91735,
-      "tp2": 6.0897,
-      "tp3": 6.3195,
-      "score": 50,
-      "entry_time": "2026-12-17T01:00:18.715736+00:00",
-      "status": "active",
-      "engines": {
-        "volume": 0,
-        "orderbook": 0,
-        "whale": 20,
-        "momentum": 20,
-        "breakout": 10
-      }
-    },
-    {
       "id": "ATOMUSDT-2026-12-17T02:34:15.293263+00:00",
       "symbol": "ATOMUSDT",
       "entry_price": 0.93,
@@ -112,6 +93,25 @@
         "whale": 20,
         "momentum": 12,
         "breakout": 0
+      }
+    },
+    {
+      "id": "ETHUSDT-2026-12-19T01:21:19.193139+00:00",
+      "symbol": "ETHUSDT",
+      "entry_price": 1546.07,
+      "sl": 1499.6879,
+      "tp1": 1592.4521,
+      "tp2": 1638.8342,
+      "tp3": 1700.677,
+      "score": 54,
+      "entry_time": "2026-12-19T01:21:19.193139+00:00",
+      "status": "active",
+      "engines": {
+        "volume": 0,
+        "orderbook": 20,
+        "whale": 12,
+        "momentum": 12,
+        "breakout": 10
       }
     }
   ],
@@ -28051,11 +28051,35 @@
       "exit_time": "2026-12-15T05:15:00+00:00",
       "pnl_pct": -3.0,
       "duration_minutes": 2743
+    },
+    {
+      "id": "AVAXUSDT-2026-12-17T01:00:18.715736+00:00",
+      "symbol": "AVAXUSDT",
+      "entry_price": 5.745,
+      "sl": 5.57265,
+      "tp1": 5.91735,
+      "tp2": 6.0897,
+      "tp3": 6.3195,
+      "score": 50,
+      "entry_time": "2026-12-17T01:00:18.715736+00:00",
+      "status": "closed",
+      "engines": {
+        "volume": 0,
+        "orderbook": 0,
+        "whale": 20,
+        "momentum": 20,
+        "breakout": 10
+      },
+      "exit_type": "timeout",
+      "exit_price": 6.118,
+      "exit_time": "2026-12-19T01:21:13.732003+00:00",
+      "pnl_pct": 6.49,
+      "duration_minutes": 2900
     }
   ],
   "meta": {
     "total_active": 6,
-    "total_closed": 1164,
-    "last_updated": "2026-12-18T23:05:38.809282+00:00"
+    "total_closed": 1165,
+    "last_updated": "2026-12-19T01:21:19.194545+00:00"
   }
 }

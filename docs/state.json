@@ -1,83 +1,73 @@
 {
-  "last_scan_time": "2026-12-18T23:05:38.807569+00:00",
-  "last_scan_time_human": "2026-12-18 23:05:38 UTC",
-  "total_scans": 3934,
-  "total_signals_sent": 1170,
-  "signals_today": 3,
-  "signals_this_week": 11,
+  "last_scan_time": "2026-12-19T01:21:19.193241+00:00",
+  "last_scan_time_human": "2026-12-19 01:21:19 UTC",
+  "total_scans": 3935,
+  "total_signals_sent": 1171,
+  "signals_today": 4,
+  "signals_this_week": 12,
   "top_scoring_pairs": [
     {
-      "symbol": "BTCUSDT",
-      "score": 30,
-      "price": 45717.77,
-      "time": "2026-12-18T23:05:38.807497+00:00"
-    },
-    {
-      "symbol": "ADAUSDT",
-      "score": 28,
-      "price": 0.1302,
-      "time": "2026-12-18T23:05:38.807522+00:00"
-    },
-    {
       "symbol": "ETHUSDT",
-      "score": 22,
-      "price": 1518.76,
-      "time": "2026-12-18T23:05:38.807511+00:00"
-    },
-    {
-      "symbol": "MATICUSDT",
-      "score": 22,
-      "price": 0.3794,
-      "time": "2026-12-18T23:05:38.807532+00:00"
-    },
-    {
-      "symbol": "LINKUSDT",
-      "score": 22,
-      "price": 7.778,
-      "time": "2026-12-18T23:05:38.807534+00:00"
-    },
-    {
-      "symbol": "ORDIUSDT",
-      "score": 22,
-      "price": 2.264,
-      "time": "2026-12-18T23:05:38.807562+00:00"
-    },
-    {
-      "symbol": "SOLUSDT",
-      "score": 16,
-      "price": 57.62,
-      "time": "2026-12-18T23:05:38.807517+00:00"
+      "score": 54,
+      "price": 1546.07,
+      "time": "2026-12-19T01:21:19.036447+00:00"
     },
     {
       "symbol": "AVAXUSDT",
-      "score": 16,
-      "price": 6.048,
-      "time": "2026-12-18T23:05:38.807525+00:00"
+      "score": 40,
+      "price": 6.118,
+      "time": "2026-12-19T01:21:19.193210+00:00"
     },
     {
-      "symbol": "UNIUSDT",
-      "score": 16,
-      "price": 4.395,
-      "time": "2026-12-18T23:05:38.807536+00:00"
+      "symbol": "SEIUSDT",
+      "score": 36,
+      "price": 0.03086,
+      "time": "2026-12-19T01:21:19.193234+00:00"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "score": 34,
+      "price": 0.7803,
+      "time": "2026-12-19T01:21:19.193206+00:00"
+    },
+    {
+      "symbol": "ADAUSDT",
+      "score": 34,
+      "price": 0.1329,
+      "time": "2026-12-19T01:21:19.193208+00:00"
+    },
+    {
+      "symbol": "LINKUSDT",
+      "score": 34,
+      "price": 7.952,
+      "time": "2026-12-19T01:21:19.193216+00:00"
+    },
+    {
+      "symbol": "NEARUSDT",
+      "score": 34,
+      "price": 2.389,
+      "time": "2026-12-19T01:21:19.193222+00:00"
+    },
+    {
+      "symbol": "APTUSDT",
+      "score": 34,
+      "price": 0.3662,
+      "time": "2026-12-19T01:21:19.193224+00:00"
     },
     {
       "symbol": "SUIUSDT",
-      "score": 16,
-      "price": 0.587,
-      "time": "2026-12-18T23:05:38.807555+00:00"
+      "score": 34,
+      "price": 0.6003,
+      "time": "2026-12-19T01:21:19.193231+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "score": 28,
+      "price": 46282.48,
+      "time": "2026-12-19T01:21:19.036437+00:00"
     }
   ],
   "recent_signals": [
-    {
-      "symbol": "SEIUSDT",
-      "entry": 0.03778,
-      "sl": 0.0366466,
-      "tp1": 0.0389134,
-      "tp2": 0.0400468,
-      "tp3": 0.041558,
-      "score": 52,
-      "timestamp": "2026-11-29T21:11:04.533581+00:00"
-    },
     {
       "symbol": "DOTUSDT",
       "entry": 0.669,
@@ -267,25 +257,34 @@
       "tp3": 1.0296,
       "score": 52,
       "timestamp": "2026-12-18T15:08:18.366529+00:00"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "entry": 1546.07,
+      "sl": 1499.6879,
+      "tp1": 1592.4521,
+      "tp2": 1638.8342,
+      "tp3": 1700.677,
+      "score": 54,
+      "timestamp": "2026-12-19T01:21:19.193139+00:00"
     }
   ],
   "engine_performance": {
     "volume": 453,
-    "orderbook": 988,
-    "whale": 478,
-    "momentum": 1011,
-    "breakout": 1091
+    "orderbook": 989,
+    "whale": 479,
+    "momentum": 1012,
+    "breakout": 1092
   },
   "bot_uptime": {
     "started_at": "2026-05-18T20:09:55.535316+00:00",
-    "scans_total": 3934
+    "scans_total": 3935
   },
   "last_error": null,
   "min_score": 50,
   "pairs_count": 25,
   "scan_interval_minutes": 5,
   "recent_max_scores": [
-    42,
     70,
     22,
     34,
@@ -334,9 +333,10 @@
     42,
     34,
     42,
-    30
+    30,
+    54
   ],
-  "avg_score_last_50_scans": 39.0,
+  "avg_score_last_50_scans": 39.3,
   "active_trades_count": 6,
-  "closed_trades_count": 1164
+  "closed_trades_count": 1165
 }
