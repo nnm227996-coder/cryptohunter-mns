@@ -1,44 +1,6 @@
 {
   "active": [
     {
-      "id": "LINKUSDT-2026-12-18T15:08:18.134624+00:00",
-      "symbol": "LINKUSDT",
-      "entry_price": 7.65,
-      "sl": 7.4205,
-      "tp1": 7.8795,
-      "tp2": 8.109,
-      "tp3": 8.415,
-      "score": 50,
-      "entry_time": "2026-12-18T15:08:18.134624+00:00",
-      "status": "active",
-      "engines": {
-        "volume": 0,
-        "orderbook": 0,
-        "whale": 20,
-        "momentum": 20,
-        "breakout": 10
-      }
-    },
-    {
-      "id": "ATOMUSDT-2026-12-18T15:08:18.366529+00:00",
-      "symbol": "ATOMUSDT",
-      "entry_price": 0.936,
-      "sl": 0.90792,
-      "tp1": 0.96408,
-      "tp2": 0.99216,
-      "tp3": 1.0296,
-      "score": 52,
-      "entry_time": "2026-12-18T15:08:18.366529+00:00",
-      "status": "active",
-      "engines": {
-        "volume": 0,
-        "orderbook": 20,
-        "whale": 20,
-        "momentum": 12,
-        "breakout": 0
-      }
-    },
-    {
       "id": "ETHUSDT-2026-12-19T01:21:19.193139+00:00",
       "symbol": "ETHUSDT",
       "entry_price": 1546.07,
@@ -28233,11 +28195,59 @@
       "exit_time": "2026-12-20T14:00:00+00:00",
       "pnl_pct": -3.0,
       "duration_minutes": 45
+    },
+    {
+      "id": "LINKUSDT-2026-12-18T15:08:18.134624+00:00",
+      "symbol": "LINKUSDT",
+      "entry_price": 7.65,
+      "sl": 7.4205,
+      "tp1": 7.8795,
+      "tp2": 8.109,
+      "tp3": 8.415,
+      "score": 50,
+      "entry_time": "2026-12-18T15:08:18.134624+00:00",
+      "status": "closed",
+      "engines": {
+        "volume": 0,
+        "orderbook": 0,
+        "whale": 20,
+        "momentum": 20,
+        "breakout": 10
+      },
+      "exit_type": "timeout",
+      "exit_price": 7.967,
+      "exit_time": "2026-12-20T17:46:48.849017+00:00",
+      "pnl_pct": 4.14,
+      "duration_minutes": 3038
+    },
+    {
+      "id": "ATOMUSDT-2026-12-18T15:08:18.366529+00:00",
+      "symbol": "ATOMUSDT",
+      "entry_price": 0.936,
+      "sl": 0.90792,
+      "tp1": 0.96408,
+      "tp2": 0.99216,
+      "tp3": 1.0296,
+      "score": 52,
+      "entry_time": "2026-12-18T15:08:18.366529+00:00",
+      "status": "closed",
+      "engines": {
+        "volume": 0,
+        "orderbook": 20,
+        "whale": 20,
+        "momentum": 12,
+        "breakout": 0
+      },
+      "exit_type": "timeout",
+      "exit_price": 0.962,
+      "exit_time": "2026-12-20T17:46:49.389770+00:00",
+      "pnl_pct": 2.78,
+      "duration_minutes": 3038
     }
   ],
   "meta": {
-    "total_active": 8,
-    "total_closed": 1170,
-    "last_updated": "2026-12-20T14:29:48.005188+00:00"
+    "total_active": 6,
+    "total_closed": 1172,
+    "last_updated": "2026-12-20T17:46:52.560874+00:00"
   }
 }
