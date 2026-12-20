@@ -39,25 +39,6 @@
       }
     },
     {
-      "id": "BTCUSDT-2026-12-20T13:14:29.823362+00:00",
-      "symbol": "BTCUSDT",
-      "entry_price": 47171.3,
-      "sl": 45756.161,
-      "tp1": 48586.439,
-      "tp2": 50001.578,
-      "tp3": 51888.43,
-      "score": 50,
-      "entry_time": "2026-12-20T13:14:29.823362+00:00",
-      "status": "active",
-      "engines": {
-        "volume": 0,
-        "orderbook": 20,
-        "whale": 20,
-        "momentum": 0,
-        "breakout": 10
-      }
-    },
-    {
       "id": "BNBUSDT-2026-12-20T13:14:30.214123+00:00",
       "symbol": "BNBUSDT",
       "entry_price": 454.6,
@@ -28248,11 +28229,35 @@
       "exit_time": "2026-12-20T21:30:00+00:00",
       "pnl_pct": -3.0,
       "duration_minutes": 495
+    },
+    {
+      "id": "BTCUSDT-2026-12-20T13:14:29.823362+00:00",
+      "symbol": "BTCUSDT",
+      "entry_price": 47171.3,
+      "sl": 45756.161,
+      "tp1": 48586.439,
+      "tp2": 50001.578,
+      "tp3": 51888.43,
+      "score": 50,
+      "entry_time": "2026-12-20T13:14:29.823362+00:00",
+      "status": "closed",
+      "engines": {
+        "volume": 0,
+        "orderbook": 20,
+        "whale": 20,
+        "momentum": 0,
+        "breakout": 10
+      },
+      "exit_type": "sl_hit",
+      "exit_price": 45756.161,
+      "exit_time": "2026-12-20T22:45:00+00:00",
+      "pnl_pct": -3.0,
+      "duration_minutes": 570
     }
   ],
   "meta": {
-    "total_active": 5,
-    "total_closed": 1173,
-    "last_updated": "2026-12-20T21:56:23.135489+00:00"
+    "total_active": 4,
+    "total_closed": 1174,
+    "last_updated": "2026-12-20T23:55:41.524902+00:00"
   }
 }
