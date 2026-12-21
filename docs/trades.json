@@ -1,25 +1,5 @@
 {
-  "active": [
-    {
-      "id": "BNBUSDT-2026-12-20T13:14:30.214123+00:00",
-      "symbol": "BNBUSDT",
-      "entry_price": 454.6,
-      "sl": 440.962,
-      "tp1": 468.238,
-      "tp2": 481.876,
-      "tp3": 500.06,
-      "score": 50,
-      "entry_time": "2026-12-20T13:14:30.214123+00:00",
-      "status": "active",
-      "engines": {
-        "volume": 0,
-        "orderbook": 0,
-        "whale": 20,
-        "momentum": 20,
-        "breakout": 10
-      }
-    }
-  ],
+  "active": [],
   "closed": [
     {
       "id": "INJUSDT-2026-05-25T12:47:12.460126+00:00",
@@ -28268,11 +28248,35 @@
       "exit_time": "2026-12-21T08:15:00+00:00",
       "pnl_pct": -3.0,
       "duration_minutes": 1065
+    },
+    {
+      "id": "BNBUSDT-2026-12-20T13:14:30.214123+00:00",
+      "symbol": "BNBUSDT",
+      "entry_price": 454.6,
+      "sl": 440.962,
+      "tp1": 468.238,
+      "tp2": 481.876,
+      "tp3": 500.06,
+      "score": 50,
+      "entry_time": "2026-12-20T13:14:30.214123+00:00",
+      "status": "closed",
+      "engines": {
+        "volume": 0,
+        "orderbook": 0,
+        "whale": 20,
+        "momentum": 20,
+        "breakout": 10
+      },
+      "exit_type": "sl_hit",
+      "exit_price": 440.962,
+      "exit_time": "2026-12-21T11:00:00+00:00",
+      "pnl_pct": -3.0,
+      "duration_minutes": 1305
     }
   ],
   "meta": {
-    "total_active": 1,
-    "total_closed": 1177,
-    "last_updated": "2026-12-21T10:52:42.202924+00:00"
+    "total_active": 0,
+    "total_closed": 1178,
+    "last_updated": "2026-12-21T16:01:20.943906+00:00"
   }
 }
