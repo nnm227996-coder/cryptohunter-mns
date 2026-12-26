@@ -1,25 +1,6 @@
 {
   "active": [
     {
-      "id": "ETHUSDT-2026-12-24T00:46:12.965086+00:00",
-      "symbol": "ETHUSDT",
-      "entry_price": 1527.81,
-      "sl": 1481.9757,
-      "tp1": 1573.6443,
-      "tp2": 1619.4786,
-      "tp3": 1680.591,
-      "score": 50,
-      "entry_time": "2026-12-24T00:46:12.965086+00:00",
-      "status": "active",
-      "engines": {
-        "volume": 0,
-        "orderbook": 20,
-        "whale": 0,
-        "momentum": 20,
-        "breakout": 10
-      }
-    },
-    {
       "id": "SUIUSDT-2026-12-24T06:47:04.060697+00:00",
       "symbol": "SUIUSDT",
       "entry_price": 0.5725,
@@ -28545,11 +28526,35 @@
       "exit_time": "2026-12-24T18:15:00+00:00",
       "pnl_pct": -3.0,
       "duration_minutes": 186
+    },
+    {
+      "id": "ETHUSDT-2026-12-24T00:46:12.965086+00:00",
+      "symbol": "ETHUSDT",
+      "entry_price": 1527.81,
+      "sl": 1481.9757,
+      "tp1": 1573.6443,
+      "tp2": 1619.4786,
+      "tp3": 1680.591,
+      "score": 50,
+      "entry_time": "2026-12-24T00:46:12.965086+00:00",
+      "status": "closed",
+      "engines": {
+        "volume": 0,
+        "orderbook": 20,
+        "whale": 0,
+        "momentum": 20,
+        "breakout": 10
+      },
+      "exit_type": "timeout",
+      "exit_price": 1571.92,
+      "exit_time": "2026-12-26T03:07:50.085605+00:00",
+      "pnl_pct": 2.89,
+      "duration_minutes": 3021
     }
   ],
   "meta": {
-    "total_active": 8,
-    "total_closed": 1183,
-    "last_updated": "2026-12-25T23:53:15.770255+00:00"
+    "total_active": 7,
+    "total_closed": 1184,
+    "last_updated": "2026-12-26T03:07:55.266752+00:00"
   }
 }
