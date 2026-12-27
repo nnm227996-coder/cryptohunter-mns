@@ -1,25 +1,6 @@
 {
   "active": [
     {
-      "id": "BTCUSDT-2026-12-25T07:01:18.819963+00:00",
-      "symbol": "BTCUSDT",
-      "entry_price": 49732.38,
-      "sl": 48240.4086,
-      "tp1": 51224.3514,
-      "tp2": 52716.3228,
-      "tp3": 54705.618,
-      "score": 50,
-      "entry_time": "2026-12-25T07:01:18.819963+00:00",
-      "status": "active",
-      "engines": {
-        "volume": 0,
-        "orderbook": 20,
-        "whale": 0,
-        "momentum": 20,
-        "breakout": 10
-      }
-    },
-    {
       "id": "INJUSDT-2026-12-26T09:46:12.791653+00:00",
       "symbol": "INJUSDT",
       "entry_price": 5.233,
@@ -67,6 +48,63 @@
       "tp3": 1735.305,
       "score": 50,
       "entry_time": "2026-12-26T20:18:09.006805+00:00",
+      "status": "active",
+      "engines": {
+        "volume": 0,
+        "orderbook": 20,
+        "whale": 0,
+        "momentum": 20,
+        "breakout": 10
+      }
+    },
+    {
+      "id": "INJUSDT-2026-12-27T09:13:45.127218+00:00",
+      "symbol": "INJUSDT",
+      "entry_price": 5.212,
+      "sl": 5.05564,
+      "tp1": 5.36836,
+      "tp2": 5.52472,
+      "tp3": 5.7332,
+      "score": 56,
+      "entry_time": "2026-12-27T09:13:45.127218+00:00",
+      "status": "active",
+      "engines": {
+        "volume": 0,
+        "orderbook": 6,
+        "whale": 20,
+        "momentum": 20,
+        "breakout": 10
+      }
+    },
+    {
+      "id": "SEIUSDT-2026-12-27T09:13:45.338477+00:00",
+      "symbol": "SEIUSDT",
+      "entry_price": 0.0304,
+      "sl": 0.029488,
+      "tp1": 0.031312,
+      "tp2": 0.032224,
+      "tp3": 0.03344,
+      "score": 62,
+      "entry_time": "2026-12-27T09:13:45.338477+00:00",
+      "status": "active",
+      "engines": {
+        "volume": 20,
+        "orderbook": 0,
+        "whale": 20,
+        "momentum": 12,
+        "breakout": 10
+      }
+    },
+    {
+      "id": "ORDIUSDT-2026-12-27T09:13:45.541281+00:00",
+      "symbol": "ORDIUSDT",
+      "entry_price": 2.226,
+      "sl": 2.15922,
+      "tp1": 2.29278,
+      "tp2": 2.35956,
+      "tp3": 2.4486,
+      "score": 50,
+      "entry_time": "2026-12-27T09:13:45.541281+00:00",
       "status": "active",
       "engines": {
         "volume": 0,
@@ -28637,11 +28675,35 @@
       "exit_time": "2026-12-27T02:28:29.100945+00:00",
       "pnl_pct": -0.22,
       "duration_minutes": 2982
+    },
+    {
+      "id": "BTCUSDT-2026-12-25T07:01:18.819963+00:00",
+      "symbol": "BTCUSDT",
+      "entry_price": 49732.38,
+      "sl": 48240.4086,
+      "tp1": 51224.3514,
+      "tp2": 52716.3228,
+      "tp3": 54705.618,
+      "score": 50,
+      "entry_time": "2026-12-25T07:01:18.819963+00:00",
+      "status": "closed",
+      "engines": {
+        "volume": 0,
+        "orderbook": 20,
+        "whale": 0,
+        "momentum": 20,
+        "breakout": 10
+      },
+      "exit_type": "timeout",
+      "exit_price": 49748.46,
+      "exit_time": "2026-12-27T09:13:41.733170+00:00",
+      "pnl_pct": 0.03,
+      "duration_minutes": 3012
     }
   ],
   "meta": {
-    "total_active": 4,
-    "total_closed": 1190,
-    "last_updated": "2026-12-27T02:54:47.200649+00:00"
+    "total_active": 6,
+    "total_closed": 1191,
+    "last_updated": "2026-12-27T09:13:45.542405+00:00"
   }
 }
