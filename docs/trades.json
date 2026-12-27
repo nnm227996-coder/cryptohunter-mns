@@ -1,25 +1,6 @@
 {
   "active": [
     {
-      "id": "INJUSDT-2026-12-26T09:46:12.791653+00:00",
-      "symbol": "INJUSDT",
-      "entry_price": 5.233,
-      "sl": 5.07601,
-      "tp1": 5.38999,
-      "tp2": 5.54698,
-      "tp3": 5.7563,
-      "score": 50,
-      "entry_time": "2026-12-26T09:46:12.791653+00:00",
-      "status": "active",
-      "engines": {
-        "volume": 0,
-        "orderbook": 20,
-        "whale": 0,
-        "momentum": 20,
-        "breakout": 10
-      }
-    },
-    {
       "id": "UNIUSDT-2026-12-26T16:31:49.708376+00:00",
       "symbol": "UNIUSDT",
       "entry_price": 4.454,
@@ -58,25 +39,6 @@
       }
     },
     {
-      "id": "INJUSDT-2026-12-27T09:13:45.127218+00:00",
-      "symbol": "INJUSDT",
-      "entry_price": 5.212,
-      "sl": 5.05564,
-      "tp1": 5.36836,
-      "tp2": 5.52472,
-      "tp3": 5.7332,
-      "score": 56,
-      "entry_time": "2026-12-27T09:13:45.127218+00:00",
-      "status": "active",
-      "engines": {
-        "volume": 0,
-        "orderbook": 6,
-        "whale": 20,
-        "momentum": 20,
-        "breakout": 10
-      }
-    },
-    {
       "id": "SEIUSDT-2026-12-27T09:13:45.338477+00:00",
       "symbol": "SEIUSDT",
       "entry_price": 0.0304,
@@ -105,6 +67,44 @@
       "tp3": 2.4486,
       "score": 50,
       "entry_time": "2026-12-27T09:13:45.541281+00:00",
+      "status": "active",
+      "engines": {
+        "volume": 0,
+        "orderbook": 20,
+        "whale": 0,
+        "momentum": 20,
+        "breakout": 10
+      }
+    },
+    {
+      "id": "BTCUSDT-2026-12-27T16:10:07.422096+00:00",
+      "symbol": "BTCUSDT",
+      "entry_price": 49970.25,
+      "sl": 48471.1425,
+      "tp1": 51469.3575,
+      "tp2": 52968.465,
+      "tp3": 54967.275,
+      "score": 50,
+      "entry_time": "2026-12-27T16:10:07.422096+00:00",
+      "status": "active",
+      "engines": {
+        "volume": 0,
+        "orderbook": 20,
+        "whale": 0,
+        "momentum": 20,
+        "breakout": 10
+      }
+    },
+    {
+      "id": "ETHUSDT-2026-12-27T16:10:07.646225+00:00",
+      "symbol": "ETHUSDT",
+      "entry_price": 1598.93,
+      "sl": 1550.9621,
+      "tp1": 1646.8979,
+      "tp2": 1694.8658,
+      "tp3": 1758.823,
+      "score": 50,
+      "entry_time": "2026-12-27T16:10:07.646225+00:00",
       "status": "active",
       "engines": {
         "volume": 0,
@@ -28699,11 +28699,59 @@
       "exit_time": "2026-12-27T09:13:41.733170+00:00",
       "pnl_pct": 0.03,
       "duration_minutes": 3012
+    },
+    {
+      "id": "INJUSDT-2026-12-26T09:46:12.791653+00:00",
+      "symbol": "INJUSDT",
+      "entry_price": 5.233,
+      "sl": 5.07601,
+      "tp1": 5.38999,
+      "tp2": 5.54698,
+      "tp3": 5.7563,
+      "score": 50,
+      "entry_time": "2026-12-26T09:46:12.791653+00:00",
+      "status": "closed",
+      "engines": {
+        "volume": 0,
+        "orderbook": 20,
+        "whale": 0,
+        "momentum": 20,
+        "breakout": 10
+      },
+      "exit_type": "sl_hit",
+      "exit_price": 5.07601,
+      "exit_time": "2026-12-27T13:30:00+00:00",
+      "pnl_pct": -3.0,
+      "duration_minutes": 1663
+    },
+    {
+      "id": "INJUSDT-2026-12-27T09:13:45.127218+00:00",
+      "symbol": "INJUSDT",
+      "entry_price": 5.212,
+      "sl": 5.05564,
+      "tp1": 5.36836,
+      "tp2": 5.52472,
+      "tp3": 5.7332,
+      "score": 56,
+      "entry_time": "2026-12-27T09:13:45.127218+00:00",
+      "status": "closed",
+      "engines": {
+        "volume": 0,
+        "orderbook": 6,
+        "whale": 20,
+        "momentum": 20,
+        "breakout": 10
+      },
+      "exit_type": "sl_hit",
+      "exit_price": 5.05564,
+      "exit_time": "2026-12-27T13:30:00+00:00",
+      "pnl_pct": -3.0,
+      "duration_minutes": 256
     }
   ],
   "meta": {
     "total_active": 6,
-    "total_closed": 1191,
-    "last_updated": "2026-12-27T09:33:58.735374+00:00"
+    "total_closed": 1193,
+    "last_updated": "2026-12-27T16:10:07.647466+00:00"
   }
 }
