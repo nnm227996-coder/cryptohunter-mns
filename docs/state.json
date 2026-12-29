@@ -1,83 +1,73 @@
 {
-  "last_scan_time": "2026-12-29T16:07:36.027388+00:00",
-  "last_scan_time_human": "2026-12-29 16:07:36 UTC",
-  "total_scans": 4026,
-  "total_signals_sent": 1202,
-  "signals_today": 3,
+  "last_scan_time": "2026-12-29T16:38:00.930101+00:00",
+  "last_scan_time_human": "2026-12-29 16:38:00 UTC",
+  "total_scans": 4027,
+  "total_signals_sent": 1203,
+  "signals_today": 4,
   "signals_this_week": 20,
   "top_scoring_pairs": [
     {
+      "symbol": "DOTUSDT",
+      "score": 54,
+      "price": 0.519,
+      "time": "2026-12-29T16:38:00.767323+00:00"
+    },
+    {
+      "symbol": "WIFUSDT",
+      "score": 44,
+      "price": 0.1105,
+      "time": "2026-12-29T16:38:00.930099+00:00"
+    },
+    {
       "symbol": "NEARUSDT",
-      "score": 36,
-      "price": 2.239,
-      "time": "2026-12-29T16:07:36.027322+00:00"
+      "score": 30,
+      "price": 2.272,
+      "time": "2026-12-29T16:38:00.930081+00:00"
     },
     {
       "symbol": "SOLUSDT",
       "score": 22,
-      "price": 59.5,
-      "time": "2026-12-29T16:07:36.027297+00:00"
+      "price": 59.6,
+      "time": "2026-12-29T16:38:00.767315+00:00"
     },
     {
       "symbol": "MATICUSDT",
       "score": 22,
       "price": 0.3794,
-      "time": "2026-12-29T16:07:36.027311+00:00"
+      "time": "2026-12-29T16:38:00.930070+00:00"
     },
     {
-      "symbol": "WIFUSDT",
+      "symbol": "LTCUSDT",
       "score": 22,
-      "price": 0.1099,
-      "time": "2026-12-29T16:07:36.027385+00:00"
+      "price": 40.01,
+      "time": "2026-12-29T16:38:00.930079+00:00"
     },
     {
-      "symbol": "DOTUSDT",
+      "symbol": "OPUSDT",
+      "score": 22,
+      "price": 0.0618,
+      "time": "2026-12-29T16:38:00.930087+00:00"
+    },
+    {
+      "symbol": "TIAUSDT",
+      "score": 22,
+      "price": 0.2377,
+      "time": "2026-12-29T16:38:00.930092+00:00"
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "score": 22,
+      "price": 3.75e-06,
+      "time": "2026-12-29T16:38:00.930097+00:00"
+    },
+    {
+      "symbol": "ETHUSDT",
       "score": 20,
-      "price": 0.515,
-      "time": "2026-12-29T16:07:36.027308+00:00"
-    },
-    {
-      "symbol": "SUIUSDT",
-      "score": 20,
-      "price": 0.5507,
-      "time": "2026-12-29T16:07:36.027332+00:00"
-    },
-    {
-      "symbol": "ATOMUSDT",
-      "score": 16,
-      "price": 0.9,
-      "time": "2026-12-29T16:07:36.027318+00:00"
-    },
-    {
-      "symbol": "UNIUSDT",
-      "score": 14,
-      "price": 4.592,
-      "time": "2026-12-29T16:07:36.027316+00:00"
-    },
-    {
-      "symbol": "AVAXUSDT",
-      "score": 12,
-      "price": 5.549,
-      "time": "2026-12-29T16:07:36.027303+00:00"
-    },
-    {
-      "symbol": "LINKUSDT",
-      "score": 12,
-      "price": 7.484,
-      "time": "2026-12-29T16:07:36.027313+00:00"
+      "price": 1542.69,
+      "time": "2026-12-29T16:38:00.767310+00:00"
     }
   ],
   "recent_signals": [
-    {
-      "symbol": "SUIUSDT",
-      "entry": 0.5725,
-      "sl": 0.555325,
-      "tp1": 0.589675,
-      "tp2": 0.60685,
-      "tp3": 0.62975,
-      "score": 50,
-      "timestamp": "2026-12-24T06:47:04.060697+00:00"
-    },
     {
       "symbol": "OPUSDT",
       "entry": 0.0648,
@@ -267,25 +257,34 @@
       "tp3": 2.3914,
       "score": 50,
       "timestamp": "2026-12-29T08:21:37.709578+00:00"
+    },
+    {
+      "symbol": "DOTUSDT",
+      "entry": 0.519,
+      "sl": 0.50343,
+      "tp1": 0.53457,
+      "tp2": 0.55014,
+      "tp3": 0.5709,
+      "score": 54,
+      "timestamp": "2026-12-29T16:38:00.929993+00:00"
     }
   ],
   "engine_performance": {
-    "volume": 459,
-    "orderbook": 1013,
+    "volume": 460,
+    "orderbook": 1014,
     "whale": 495,
-    "momentum": 1039,
-    "breakout": 1120
+    "momentum": 1040,
+    "breakout": 1121
   },
   "bot_uptime": {
     "started_at": "2026-05-18T20:09:55.535316+00:00",
-    "scans_total": 4026
+    "scans_total": 4027
   },
   "last_error": null,
   "min_score": 50,
   "pairs_count": 25,
   "scan_interval_minutes": 5,
   "recent_max_scores": [
-    36,
     32,
     40,
     40,
@@ -334,9 +333,10 @@
     56,
     50,
     54,
-    36
+    36,
+    54
   ],
-  "avg_score_last_50_scans": 40.9,
-  "active_trades_count": 3,
+  "avg_score_last_50_scans": 41.3,
+  "active_trades_count": 4,
   "closed_trades_count": 1199
 }
