@@ -1,5 +1,25 @@
 {
-  "active": [],
+  "active": [
+    {
+      "id": "DOTUSDT-2026-12-29T00:59:41.498128+00:00",
+      "symbol": "DOTUSDT",
+      "entry_price": 0.516,
+      "sl": 0.50052,
+      "tp1": 0.53148,
+      "tp2": 0.54696,
+      "tp3": 0.5676,
+      "score": 56,
+      "entry_time": "2026-12-29T00:59:41.498128+00:00",
+      "status": "active",
+      "engines": {
+        "volume": 20,
+        "orderbook": 12,
+        "whale": 12,
+        "momentum": 12,
+        "breakout": 0
+      }
+    }
+  ],
   "closed": [
     {
       "id": "INJUSDT-2026-05-25T12:47:12.460126+00:00",
@@ -28779,8 +28799,8 @@
     }
   ],
   "meta": {
-    "total_active": 0,
+    "total_active": 1,
     "total_closed": 1199,
-    "last_updated": "2026-12-28T17:38:34.088280+00:00"
+    "last_updated": "2026-12-29T00:59:41.499497+00:00"
   }
 }
