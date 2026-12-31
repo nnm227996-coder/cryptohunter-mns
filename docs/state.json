@@ -1,70 +1,70 @@
 {
-  "last_scan_time": "2026-12-31T18:09:46.037148+00:00",
-  "last_scan_time_human": "2026-12-31 18:09:46 UTC",
-  "total_scans": 4042,
+  "last_scan_time": "2026-12-31T18:14:30.020657+00:00",
+  "last_scan_time_human": "2026-12-31 18:14:30 UTC",
+  "total_scans": 4043,
   "total_signals_sent": 1208,
   "signals_today": 2,
   "signals_this_week": 20,
   "top_scoring_pairs": [
     {
+      "symbol": "DOTUSDT",
+      "score": 32,
+      "price": 0.524,
+      "time": "2026-12-31T18:14:30.020640+00:00"
+    },
+    {
       "symbol": "MATICUSDT",
       "score": 22,
       "price": 0.3794,
-      "time": "2026-12-31T18:09:46.037117+00:00"
+      "time": "2026-12-31T18:14:30.020641+00:00"
     },
     {
-      "symbol": "BTCUSDT",
+      "symbol": "SOLUSDT",
       "score": 20,
-      "price": 49155.45,
-      "time": "2026-12-31T18:09:46.037077+00:00"
+      "price": 59.49,
+      "time": "2026-12-31T18:14:30.020635+00:00"
     },
     {
       "symbol": "ADAUSDT",
       "score": 20,
-      "price": 0.1242,
-      "time": "2026-12-31T18:09:46.037109+00:00"
+      "price": 0.1243,
+      "time": "2026-12-31T18:14:30.020637+00:00"
     },
     {
       "symbol": "PEPEUSDT",
       "score": 20,
       "price": 3.76e-06,
-      "time": "2026-12-31T18:09:46.037144+00:00"
+      "time": "2026-12-31T18:14:30.020655+00:00"
     },
     {
-      "symbol": "DOTUSDT",
+      "symbol": "XRPUSDT",
       "score": 12,
-      "price": 0.524,
-      "time": "2026-12-31T18:09:46.037115+00:00"
+      "price": 0.7394,
+      "time": "2026-12-31T18:14:30.020636+00:00"
     },
     {
       "symbol": "ATOMUSDT",
       "score": 12,
-      "price": 0.948,
-      "time": "2026-12-31T18:09:46.037123+00:00"
+      "price": 0.95,
+      "time": "2026-12-31T18:14:30.020644+00:00"
+    },
+    {
+      "symbol": "NEARUSDT",
+      "score": 12,
+      "price": 2.528,
+      "time": "2026-12-31T18:14:30.020646+00:00"
     },
     {
       "symbol": "ARBUSDT",
       "score": 12,
-      "price": 0.0946,
-      "time": "2026-12-31T18:09:46.037131+00:00"
+      "price": 0.0947,
+      "time": "2026-12-31T18:14:30.020648+00:00"
     },
     {
       "symbol": "BNBUSDT",
       "score": 6,
-      "price": 461.6,
-      "time": "2026-12-31T18:09:46.037096+00:00"
-    },
-    {
-      "symbol": "XRPUSDT",
-      "score": 6,
-      "price": 0.7389,
-      "time": "2026-12-31T18:09:46.037105+00:00"
-    },
-    {
-      "symbol": "AVAXUSDT",
-      "score": 6,
-      "price": 5.519,
-      "time": "2026-12-31T18:09:46.037111+00:00"
+      "price": 461.9,
+      "time": "2026-12-31T18:14:30.020634+00:00"
     }
   ],
   "recent_signals": [
@@ -278,14 +278,13 @@
   },
   "bot_uptime": {
     "started_at": "2026-05-18T20:09:55.535316+00:00",
-    "scans_total": 4042
+    "scans_total": 4043
   },
   "last_error": null,
   "min_score": 50,
   "pairs_count": 25,
   "scan_interval_minutes": 5,
   "recent_max_scores": [
-    42,
     32,
     48,
     44,
@@ -334,9 +333,10 @@
     46,
     48,
     42,
-    22
+    22,
+    32
   ],
-  "avg_score_last_50_scans": 41.8,
+  "avg_score_last_50_scans": 41.6,
   "active_trades_count": 2,
   "closed_trades_count": 1206
 }
