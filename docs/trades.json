@@ -1,25 +1,6 @@
 {
   "active": [
     {
-      "id": "DOTUSDT-2026-12-29T22:10:30.305066+00:00",
-      "symbol": "DOTUSDT",
-      "entry_price": 0.518,
-      "sl": 0.50246,
-      "tp1": 0.53354,
-      "tp2": 0.54908,
-      "tp3": 0.5698,
-      "score": 50,
-      "entry_time": "2026-12-29T22:10:30.305066+00:00",
-      "status": "active",
-      "engines": {
-        "volume": 0,
-        "orderbook": 20,
-        "whale": 0,
-        "momentum": 20,
-        "breakout": 10
-      }
-    },
-    {
       "id": "BTCUSDT-2026-12-30T22:49:09.729061+00:00",
       "symbol": "BTCUSDT",
       "entry_price": 49718.09,
@@ -28983,11 +28964,35 @@
       "exit_time": "2026-12-31T18:09:42.766409+00:00",
       "pnl_pct": 0.96,
       "duration_minutes": 2971
+    },
+    {
+      "id": "DOTUSDT-2026-12-29T22:10:30.305066+00:00",
+      "symbol": "DOTUSDT",
+      "entry_price": 0.518,
+      "sl": 0.50246,
+      "tp1": 0.53354,
+      "tp2": 0.54908,
+      "tp3": 0.5698,
+      "score": 50,
+      "entry_time": "2026-12-29T22:10:30.305066+00:00",
+      "status": "closed",
+      "engines": {
+        "volume": 0,
+        "orderbook": 20,
+        "whale": 0,
+        "momentum": 20,
+        "breakout": 10
+      },
+      "exit_type": "timeout",
+      "exit_price": 0.521,
+      "exit_time": "2026-12-31T23:29:36.775940+00:00",
+      "pnl_pct": 0.58,
+      "duration_minutes": 2959
     }
   ],
   "meta": {
-    "total_active": 2,
-    "total_closed": 1206,
-    "last_updated": "2026-12-31T18:14:30.021502+00:00"
+    "total_active": 1,
+    "total_closed": 1207,
+    "last_updated": "2026-12-31T23:29:39.754255+00:00"
   }
 }
