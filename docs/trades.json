@@ -1,25 +1,6 @@
 {
   "active": [
     {
-      "id": "DOTUSDT-2026-12-29T00:59:41.498128+00:00",
-      "symbol": "DOTUSDT",
-      "entry_price": 0.516,
-      "sl": 0.50052,
-      "tp1": 0.53148,
-      "tp2": 0.54696,
-      "tp3": 0.5676,
-      "score": 56,
-      "entry_time": "2026-12-29T00:59:41.498128+00:00",
-      "status": "active",
-      "engines": {
-        "volume": 20,
-        "orderbook": 12,
-        "whale": 12,
-        "momentum": 12,
-        "breakout": 0
-      }
-    },
-    {
       "id": "ATOMUSDT-2026-12-29T07:56:09.738060+00:00",
       "symbol": "ATOMUSDT",
       "entry_price": 0.904,
@@ -86,44 +67,6 @@
       "tp3": 0.5698,
       "score": 50,
       "entry_time": "2026-12-29T22:10:30.305066+00:00",
-      "status": "active",
-      "engines": {
-        "volume": 0,
-        "orderbook": 20,
-        "whale": 0,
-        "momentum": 20,
-        "breakout": 10
-      }
-    },
-    {
-      "id": "UNIUSDT-2026-12-29T22:10:30.612769+00:00",
-      "symbol": "UNIUSDT",
-      "entry_price": 4.549,
-      "sl": 4.41253,
-      "tp1": 4.68547,
-      "tp2": 4.82194,
-      "tp3": 5.0039,
-      "score": 52,
-      "entry_time": "2026-12-29T22:10:30.612769+00:00",
-      "status": "active",
-      "engines": {
-        "volume": 0,
-        "orderbook": 20,
-        "whale": 20,
-        "momentum": 12,
-        "breakout": 0
-      }
-    },
-    {
-      "id": "NEARUSDT-2026-12-30T09:52:11.274680+00:00",
-      "symbol": "NEARUSDT",
-      "entry_price": 2.376,
-      "sl": 2.30472,
-      "tp1": 2.44728,
-      "tp2": 2.51856,
-      "tp3": 2.6136,
-      "score": 50,
-      "entry_time": "2026-12-30T09:52:11.274680+00:00",
       "status": "active",
       "engines": {
         "volume": 0,
@@ -28948,11 +28891,83 @@
       "exit_time": "2026-12-28T07:00:00+00:00",
       "pnl_pct": -3.0,
       "duration_minutes": 2081
+    },
+    {
+      "id": "DOTUSDT-2026-12-29T00:59:41.498128+00:00",
+      "symbol": "DOTUSDT",
+      "entry_price": 0.516,
+      "sl": 0.50052,
+      "tp1": 0.53148,
+      "tp2": 0.54696,
+      "tp3": 0.5676,
+      "score": 56,
+      "entry_time": "2026-12-29T00:59:41.498128+00:00",
+      "status": "closed",
+      "engines": {
+        "volume": 20,
+        "orderbook": 12,
+        "whale": 12,
+        "momentum": 12,
+        "breakout": 0
+      },
+      "exit_type": "timeout",
+      "exit_price": 0.551,
+      "exit_time": "2026-12-31T03:08:36.950298+00:00",
+      "pnl_pct": 6.78,
+      "duration_minutes": 3008
+    },
+    {
+      "id": "UNIUSDT-2026-12-29T22:10:30.612769+00:00",
+      "symbol": "UNIUSDT",
+      "entry_price": 4.549,
+      "sl": 4.41253,
+      "tp1": 4.68547,
+      "tp2": 4.82194,
+      "tp3": 5.0039,
+      "score": 52,
+      "entry_time": "2026-12-29T22:10:30.612769+00:00",
+      "status": "closed",
+      "engines": {
+        "volume": 0,
+        "orderbook": 20,
+        "whale": 20,
+        "momentum": 12,
+        "breakout": 0
+      },
+      "exit_type": "tp3_hit",
+      "exit_price": 5.0039,
+      "exit_time": "2026-12-31T00:30:00+00:00",
+      "pnl_pct": 10.0,
+      "duration_minutes": 1579
+    },
+    {
+      "id": "NEARUSDT-2026-12-30T09:52:11.274680+00:00",
+      "symbol": "NEARUSDT",
+      "entry_price": 2.376,
+      "sl": 2.30472,
+      "tp1": 2.44728,
+      "tp2": 2.51856,
+      "tp3": 2.6136,
+      "score": 50,
+      "entry_time": "2026-12-30T09:52:11.274680+00:00",
+      "status": "closed",
+      "engines": {
+        "volume": 0,
+        "orderbook": 20,
+        "whale": 0,
+        "momentum": 20,
+        "breakout": 10
+      },
+      "exit_type": "tp3_hit",
+      "exit_price": 2.6136,
+      "exit_time": "2026-12-31T01:00:00+00:00",
+      "pnl_pct": 10.0,
+      "duration_minutes": 907
     }
   ],
   "meta": {
-    "total_active": 9,
-    "total_closed": 1199,
-    "last_updated": "2026-12-30T22:54:25.194093+00:00"
+    "total_active": 6,
+    "total_closed": 1202,
+    "last_updated": "2026-12-31T03:08:41.405966+00:00"
   }
 }
